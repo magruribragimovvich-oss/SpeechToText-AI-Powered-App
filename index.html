@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speech to Text</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scene">
+        <div class="ambient ambient-left" aria-hidden="true"></div>
+        <div class="ambient ambient-right" aria-hidden="true"></div>
+        <div class="orbit-glow" aria-hidden="true"></div>
+
+        <main class="app-shell">
+            <section class="assistant-card">
+                <button class="close-chip" type="button" aria-label="Decorative close button" tabindex="-1">&times;</button>
+
+                <div class="card-copy">
+                    <p class="eyebrow">Speech to Text</p>
+                    <div class="transcript-panel">
+                        <p id="output">Your speech will appear here...</p>
+                    </div>
+                    <p id="status">Click to start</p>
+                </div>
+
+                <div class="visualizer" aria-hidden="true">
+                    <div class="visualizer-grid"></div>
+                    <canvas class="waveform-canvas" id="waveformCanvas"></canvas>
+                    <div class="wave-glow"></div>
+                </div>
+
+                <div class="mic-dock">
+                    <button id="micBtn" type="button" aria-label="Toggle microphone">&#127908;</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="waveform.js" defer></script>
+    <script src="logic.js" defer></script>
+</body>
+</html>
