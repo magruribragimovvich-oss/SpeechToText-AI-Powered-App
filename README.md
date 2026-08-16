@@ -187,16 +187,3 @@ Deployment as a production application
 License
 
 This project is available for learning and experimentation.
-
-
-
-### One important thing
-
-
-I've deliberately **not claimed that the speech recognition itself uses Gemini or OpenAI**. Your code shows that the browser's `SpeechRecognition` API handles the speech input, while Gemini handles the AI response. That's the technically accurate description. :contentReference[oaicite:2]{index=2}
-
-
-And the waveform section is also grounded in your actual implementation: microphone audio is obtained with `getUserMedia`, analyzed through `AudioContext`/`AnalyserNode`, and rendered onto a canvas. 
-```
-:contentReference[oaicite:3]{index=3} :contentReference[oaicite:4]{index=4}
-```
